@@ -1,7 +1,7 @@
-:HL["/richardrosalaw-site1/_next/static/chunks/1zym38gxjb1y2.css","style"]
+:HL["/_next/static/chunks/1zym38gxjb1y2.css","style"]
 :HC["/",""]
-:HL["/richardrosalaw-site1/images/brand/rr-monogram.png","image"]
-:HL["/richardrosalaw-site1/images/brand/rr-logo-full.png","image"]
+:HL["/images/brand/rr-monogram.png","image"]
+:HL["/images/brand/rr-logo-full.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"affiliates","h":64,"c":"$Q2"}]]
-0:{"b":"vQwob6GSkqWydCcTQ_Gqr","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"VT11LEMAeBuVzTEUenPPc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
