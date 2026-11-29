@@ -1,6 +1,6 @@
-:HL["/richardrosalaw-site1/_next/static/chunks/2p2_5k56x7ym9.css","style"]
+:HL["/richardrosalaw-site1/_next/static/chunks/3_z_r-flu-71f.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"service","t":"d","k":"purchase","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"start","h":131136,"c":"$Q2"}]]
-0:{"b":"VhFJS1xGYCt-aR7L8fYWV","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"19h39llCCmdggBDoXYqac","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
