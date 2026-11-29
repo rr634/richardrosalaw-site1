@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/richardrosalaw-site1/_next/static/chunks/1er3ftyd22u6o.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+c:I[22016,["$3"],""]
+d:I[97367,["$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3"],"$13"]
+7:X
+7:C
+8:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","section",null,{"className":"page-head","children":["$undefined",["$","div",null,{"className":"container","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","span","/practice",{"children":[false,["$","$Lc",null,{"href":"/practice","children":"Services"}]]}]]}],["$","span",null,{"className":"draft-flag","children":"Draft · pending attorney review"}],"$undefined",["$","h1",null,{"children":"Financing & Lending"}],["$","p",null,{"className":"lede","style":{"maxWidth":"56ch"},"children":"Loan documentation and closings for borrowers and private lenders."}]]}]]}],["$","section",null,{"className":"section","children":["$","div",null,{"className":"container grid split","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Overview"}],["$","div",null,{"className":"card","style":{"marginTop":8,"height":"auto"},"children":[["$","h3",null,{"children":"Refinancing"}],["$","p",null,{"className":"small","children":["Refinance closing and title."," Takes about three minutes."]}],["$","$Lc",null,{"href":"/start/refinance","className":"btn btn-primary","style":{"marginTop":16},"children":["Start now ",["$","span",null,{"className":"arrow","aria-hidden":"true"}]]}]]}],"$undefined"]}],["$","div",null,{"className":"prose","children":[["$","p",null,{"className":"lede","style":{"maxWidth":"none"},"children":"We represent borrowers and private lenders in real estate-secured financing."}],["$","h2",null,{"children":"What we handle"}],["$","ul",null,{"className":"check-list","children":[["$","li","Loan document review and negotiation",{"children":"Loan document review and negotiation"}],["$","li","Private and bridge loan documentation",{"children":"Private and bridge loan documentation"}],["$","li","Refinances",{"children":"Refinances"}],["$","li","Loan closings and title requirements",{"children":"Loan closings and title requirements"}]]}],["$","p",null,{"className":"small muted","style":{"marginTop":32},"children":["Jurisdiction: ","Florida","."," ","Draft prepared for attorney review; not yet approved."]}]]}]]}]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"name\":\"Financing & Lending\",\"description\":\"Loan documentation and closings for borrowers and private lenders.\",\"provider\":{\"@type\":\"LegalService\",\"name\":\"Richard Rosa Law\",\"url\":\"https://richardrosalaw.com\"},\"areaServed\":{\"@type\":\"State\",\"name\":\"Florida\"}}"}}]],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"financing-and-lending","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$7","s":"$8"},"c":"$Qb"}]]
+1:[["children",{"s":"practice","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0c0e"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Financing & Lending — Richard Rosa Law"}],["$","meta","1",{"name":"description","content":"Loan documentation and closings for borrowers and private lenders."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://richardrosalaw.com/practice/financing-and-lending/"}],["$","meta","4",{"property":"og:title","content":"Financing & Lending — Richard Rosa Law"}],["$","meta","5",{"property":"og:description","content":"Loan documentation and closings for borrowers and private lenders."}],["$","meta","6",{"property":"og:site_name","content":"Richard Rosa Law"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Financing & Lending — Richard Rosa Law"}],["$","meta","11",{"name":"twitter:description","content":"Loan documentation and closings for borrowers and private lenders."}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"VhFJS1xGYCt-aR7L8fYWV"}
+f:null
+17:true
+8:300
+8:C
+16:0
+a:"$undefined"
+6:"$undefined"
+15:"$undefined"
+10:"$undefined"

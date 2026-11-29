@@ -1,0 +1,6 @@
+:HL["/richardrosalaw-site1/_next/static/chunks/2p2_5k56x7ym9.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"page","t":"d","k":"terms","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"legal","h":131136,"c":"$Q2"}]]
+0:{"b":"VhFJS1xGYCt-aR7L8fYWV","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
